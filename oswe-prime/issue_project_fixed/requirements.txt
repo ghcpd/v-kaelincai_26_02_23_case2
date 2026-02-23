@@ -1,0 +1,13 @@
+# SQLMesh Issue #2443 - BigQuery Project ID with Hyphens
+# Dependencies for running the bug demonstration
+
+# Core dependencies
+sqlglot>=25.0.0
+pytest>=9.0.0
+pandas>=2.0.0
+
+# Optional: For actual SQLMesh integration (not needed for this demo)
+# sqlmesh>=0.90.0
+
+# Testing utilities
+pytest-mock>=3.12.0
